@@ -2,7 +2,7 @@ Notes on Project Setup
 -----------------------
 * 2 week sprints going forward
 * first sprint was longer
-* using ZenHub (to get estimate the times - not provided by GitHub)
+* using ZenHub (to estimate the times - not provided by GitHub)
   - https://app.zenhub.com/workspaces/human-connection-nitro-5c0154ecc699f60fc92cf11f/boards?repos=152252353
   - upforgrabs links to github project https://github.com/orgs/Human-Connection/projects/10?card_filter_query=label%3A%22good+first+issue%22
   - ordering on ZenHub not necessarily reflected on GitHub projects
