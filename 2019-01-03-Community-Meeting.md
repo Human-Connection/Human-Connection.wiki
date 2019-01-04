@@ -90,7 +90,7 @@ Action Items
 ------------
 * (all) anything that can be shared/published should be sent to the marketing team
   - e.g. snippets of videos, blogs etc.
-* (sam) share the meeting notes
+* (sam) share the meeting notes DONE 
 * (matt) will poll folks about other pair programming times
 * (robert) invite sam to zoom chat (to talk to marketing team "Jasi, Hardy and Sensi")
 * (sam/matt) get a high level contributing and code of conduct into the top level
