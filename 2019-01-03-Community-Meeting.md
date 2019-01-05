@@ -13,7 +13,7 @@ Notes on Project Setup
 * core team
   - all the people who is hired by HC non-profit corporation
   - 9 people
-    - 2 core developers (Robert and Frank)
+    - 2 core developers (Robert and Greg)
     - 3 marketeers Jasi, Hardy and Sensi
     - Martin head of IT and former data privacy head
     - Victor doing accounting
