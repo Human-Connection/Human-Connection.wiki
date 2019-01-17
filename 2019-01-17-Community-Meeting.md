@@ -159,6 +159,6 @@ Action Items
 -----------
 
 * (robert) connect Matt to zoom
-* (sam) attend next kickoff, check with Robert about meeting formats
+* (sam) attend next kickoff, check with Robert about meeting formats - are we recording/sharing activity enough?
 
 
