@@ -132,28 +132,28 @@ Robert
 
 After Sam notes
 ===============
--Show progress, because user patience might be wearing thing.
--Marketing the progress would be helpful
- *progress toward new codebase
- *post to Alpha 
+* Show progress, because user patience might be wearing thing.
+* Marketing the progress would be helpful
+  - progress toward new codebase
+  - post to Alpha 
   -> Community meeting vs. User community meeting vs. DEVELOPER Community meeting.
--Getting to NITRO version would lift some of the burden.
--Going public would be a huge milestone
- *need more features first
-   —moderating content features
-     *disabling content
-     *filtering content? (smart filters)
+* Getting to NITRO version would lift some of the burden.
+* Going public would be a huge milestone
+  - need more features first
+    — moderating content features
+      - disabling content
+      - filtering content? (smart filters)
             —> users complaining of some of what they see
             -> user ability to blacklist content
-     *view of questionable content
--Faith
- *To WIP or not to WIP—that is the question.
--Docker image size variability, depending on where it's hosted (dockerhub, locally, deployment)
- *what's going on?
--Elixir Connection
- -Armin (@sensei) having trouble (commonspub in Elixir)
-  *graphql to activitypub
- -Pair w/Federico (Robert & Armin)
+      - view of questionable content
+* Faith
+  - To WIP or not to WIP—that is the question.
+* Docker image size variability, depending on where it's hosted (dockerhub, locally, deployment)
+ - what's going on?
+*  Elixir Connection
+  - Armin (@sensei) having trouble (commonspub in Elixir)
+    - graphql to activitypub
+  - Pair w/Federico (Robert & Armin)
 
 Action Items
 -----------
