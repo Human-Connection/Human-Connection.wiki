@@ -1,5 +1,5 @@
-Community Meeting Notes
------------------------
+Developers Community Meeting Notes
+----------------------------------
 
 * [24th January 2019](2019-01-24-Community-Meeting)
 * [17th January 2019](2019-01-17-Community-Meeting)
