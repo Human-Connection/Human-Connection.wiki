@@ -132,6 +132,7 @@ Action items
 * (lala owner of discord server) try out discord-slack integration (sam to follow up)
 * (?) how can we run the documentation locally (used to be possible)
 * (sam/matt) ensure to reach out to people who are joining on the discord channel 
+* (sam) greeter bots for HC channels?
 
 
 
