@@ -131,6 +131,7 @@ Action items
 * (matt) provide yt username to robert
 * (lala owner of discord server) try out discord-slack integration (sam to follow up)
 * (?) how can we run the documentation locally (used to be possible)
+* (sam/matt) ensure to reach out to people who are joining on the discord channel 
 
 
 
