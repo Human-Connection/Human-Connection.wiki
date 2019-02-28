@@ -3,7 +3,7 @@ Developers Community Meeting Notes
 
 * [28th February 2019](2019-02-28-Community-Meeting)
 * [21st February 2019](2019-02-21-Community-Meeting)
-* [14th January 2019](2019-02-14-Community-Meeting)
+* [14th February 2019](2019-02-14-Community-Meeting)
 * [7th February 2019](2019-02-07-Community-Meeting)
 * [31st January 2019](2019-01-31-Community-Meeting)
 * [24th January 2019](2019-01-24-Community-Meeting)
