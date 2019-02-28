@@ -9,19 +9,22 @@ Previous Action Items
 
 
 Wolfgang
+-------
 neo4j Luke/Sam issue… Luke resolved with Neo4j Community
 wait to change docs till we confirm fix/others encounter issue
 docker installation docs rewritten
 blocker testing within docker container(Robert: don’t run full stack testing in container, use cypress locally)
 Matt and Wolfgang working on the SearchInput component, migrating code, styling, field kind of working… pairing session later today 6:30pm UTC(?)
 
-Matt 
+Matt
+----- 
 new pairing sessions Mondays 6pm UTC(?) and Thursdays 4:30pm(?) or 6:30pm(?)
 Robert says it would be nice to help out with cypress tests for Editor https://github.com/Human-Connection/Nitro-Web/pull/153
 coveralls, coverage(?)
 backend/api for search feature(?) Robert and Greg shared some ideas on the `PR`
 
 Robert
+-----
 Put in `PR` for fullTextSearch
 need to change Neo4j default user password
 created bash script for this/run migrations
@@ -30,6 +33,7 @@ creating executable documentation in the form of cucumber tests, which is open s
 will post repo to share with others
 
 Francesco
+--------
 sees lack of central point to organize with activity pub
 https://socialhub.network/c/activitypub conference
 needs coordination, not just a protocol
