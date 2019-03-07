@@ -1,12 +1,10 @@
+Meeting Date/Time Overview
+--------------------------
+* [Meeting Overview](Meeting-Overview)
+
 Open App Ecosystem
 -------------------
 * [7 March 2019](2019-03-07-Open-App-Ecosystem)
-
-Meeting Date/Time Overview
---------------------------
-
-* [Meeting Overview](Meeting-Overview)
-
 
 Developers Community Meeting Notes
 ----------------------------------
