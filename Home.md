@@ -1,6 +1,6 @@
 Pros/Cons Multiple Repos vs Monorepo
 ------------------------------------
-* [Multiple repos vs Monorepo](Pros/Cons Multiple Repos vs Monorepo)
+* [Multiple repos vs Monorepo](Multiple-Repos-vs-Monorepo)
 
 Meeting Date/Time Overview
 --------------------------
