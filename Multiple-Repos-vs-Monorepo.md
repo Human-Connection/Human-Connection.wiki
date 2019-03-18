@@ -1,16 +1,24 @@
-|Pros   |Cons  |
-|--:    |--:   |
-|       |      |
-|       |      |
-|       |      |
-|       |      |
-|       |      |
-|       |      |
-|       |      |
-|       |      |
-|       |      |
-|       |      |
-|       |      |
-|       |      |
-|       |      |
-|       |      |
+| Pros                                                                              | Cons                                                                                                                                            |
+| --:                                                                               | --:                                                                                                                                             |
+| Less errors, you don't have to remember to check out the correct branches         | having separate repos makes it easier to change the front end of back end independently I guess                                                 |
+| Easier code review, you have all changes for one feature in just one location     | There will be more „frontends“ like native Apps in the future. The Frontend is just one „consumer“ of the backend. Therefore they are separate. |
+| A push will trigger fullstack tests also for changes to the backend               | we have to stop :octagonal_sign: development and finish all features that where started before migrating into another repository.               |
+| Factories in Cypress tests reference a folder *within* the repo                   | does the repo become bigger and individual files are harder to find.                                                                            |
+| Just one command to get all code -> easier setup for beginners, less instructions | I think there will be a lot of issues in a possible transition. I fear that we will loose a lot of time with something like that.               |
+| Deployments don't have to check out the Frontend+Backend code, it's already there | having a monolithic repo can be intimidating for beginners who want to contribute                                                               |
+| Frontend does not have to check out the Backend code for fullstack testing        | I do not see the pros outweight the cons, so its just a taste thing and will be more work in the end.                                           |
+| No triggers of a Travis CI build across repos                                     | should not be our priority right now                                                                                                            |
+| slowing down development                                                          |                                                                                                                                                 |
+|                                                                                   |                                                                                                                                                 |
+|                                                                                   |                                                                                                                                                 |
+|                                                                                   |                                                                                                                                                 |
+|                                                                                   |                                                                                                                                                 |
+|                                                                                   |                                                                                                                                                 |
+|                                                                                   |                                                                                                                                                 |
+|                                                                                   |                                                                                                                                                 |
+|                                                                                   |                                                                                                                                                 |
+|                                                                                   |                                                                                                                                                 |
+|                                                                                   |                                                                                                                                                 |
+|                                                                                   |                                                                                                                                                 |
+|                                                                                   |                                                                                                                                                 |
+|                                                                                   |                                                                                                                                                 |
