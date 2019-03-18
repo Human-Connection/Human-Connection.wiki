@@ -11,7 +11,7 @@ Some events occur weekly and others biweekly - in the list below we include exam
   - Thursday - [pairing](https://www.agileventures.org/events/human-connection-pairing-session-099538d6-4513-4a94-a3ff-be954eb628f3) 16:45 - 17:45
 
 * Week 2
-  - Tuesday - pairing 10:30 UTC (matt + ?)
+  - Tuesday - pairing 18:30 UTC (matt + ?)
   - Wednesday - pairing 10:30 UTC (matt + ?)
   - Thursday - Developers Strategy meeting 10:00 UTC (Dennis, Wolfgang, Greg, Lala, Matt, Sam)
   - Thursday - [community meeting](https://www.agileventures.org/events/human-connection-community-meeting) 15:00 UTC (matt + sam + robert + many)
