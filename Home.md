@@ -33,5 +33,5 @@ Sprint Kickoff
 Sprint Review
 --------------------
 
-* [18th February 2019](2019-03-18-Sprint-Review)
+* [18th March 2019](2019-03-18-Sprint-Review)
 * [4th February 2019](2019-02-04-Sprint-Retrospective)
