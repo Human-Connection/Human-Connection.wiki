@@ -5,7 +5,7 @@ Robert can't make it
 Martin - new sprint is Gaia, and has created epic
 
 - gaia - 50 points
-- has robert doubled the estimates
+- has robert doubled the estimates?
 
 martin - new tasks coming up should be added to milestone to give better sense of what work has been done
 
