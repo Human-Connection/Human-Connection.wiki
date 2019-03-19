@@ -27,9 +27,11 @@ Developers Community Meeting Notes
 Sprint Kickoff
 --------------
 
+* [19th March 2019](2019-03-19-Sprint-Kickoff)
 * [5th February 2019](2019-02-05-Sprint-Kickoff)
 
-Sprint Retrospective
+Sprint Review
 --------------------
 
+* [18th February 2019](2019-03-18-Sprint-Review)
 * [4th February 2019](2019-02-04-Sprint-Retrospective)
