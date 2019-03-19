@@ -27,10 +27,10 @@ Martin - will open old issues and then add them to epic ...
 * Pairing session at 16:45 UTC Wednesday
 * Friday morning pair with greg
 
-Martin has no strong feelings either way about mono vs multi-repos
-Matt and Martin discussing it a little 
-Matt points out Robert has been distressed about it
-Matt: the two main full time developers are on either sides
+Martin has no strong feelings either way about mono vs multi-repos  
+Matt and Martin discussing it a little   
+Matt points out Robert has been distressed about it  
+Matt: the two main full time developers are on either sides  
 
 
 
