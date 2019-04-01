@@ -38,7 +38,7 @@ Joseph: can we start with the most important stuff (the sprint stuff)
 
 Action Item
 -----------
-* (all) add releases to zenhub
+* (all) add releases to zenhub  
   ---> maybe add to multiple releases  
   ---> alpha-nitro switch  
   ---> private beta release  
