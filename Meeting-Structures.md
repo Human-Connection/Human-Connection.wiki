@@ -3,16 +3,16 @@ Meetings should have a strong moderator who can keep the meeting on track for it
 Sprint Kickoff meeting (1 hour)
 ----------------------
 
-1) Quick check in with each person about how much time they have and critical info they need
-2) Sprint planning 
-  - ensure that we have sufficient tickets in the current milestone and that they are assigned
-  - may involve estimation from the team
-3) Check on any open PRs (if time)
+1. Quick check in with each person about how much time they have and critical info they need
+2. Sprint planning 
+    - ensure that we have sufficient tickets in the current milestone and that they are assigned
+    - may involve estimation from the team
+3. Check on any open PRs (if time)
 
 Client Review Meeting (1 hour)
 ---------------------
 
-1) client representative reviews all latest features in the interface to confirm each works as described
+1. client representative reviews all latest features in the interface to confirm each works as described
 
 PROPOSAL: allow each person in meeting to take turn of client representative for each completed feature 
     - e.g. 4 merged features
