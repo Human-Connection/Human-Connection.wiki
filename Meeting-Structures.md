@@ -6,7 +6,7 @@ Sprint Kickoff meeting (1 hour bi-weekly)
 1. Quick check in with each person about how much time they have and critical info they need
 2. Sprint planning 
     - ensure that we have sufficient tickets in the current milestone and that they are assigned
-    - may involve estimation from the team
+    - may involve estimation from the team (do we have time to estimate all tickets with team present in 1 hour meeting?)
 3. Check on any open PRs (if time)
 
 Client Review Meeting (1 hour bi-weekly)
