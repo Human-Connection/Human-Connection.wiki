@@ -2,7 +2,7 @@ Some events occur weekly and others biweekly - in the list below we include exam
 
 * Week 1
   - Monday - [retro (review)](https://www.agileventures.org/events/human-connection-end-of-sprint-review-with-product-owner) 11:00 UTC (matt, robert, greg, martin)
-  - Tuesday - kickoff 9:00 UTC (matt, robert, greg, martin, joseph)
+  - Tuesday - kickoff 11:00 UTC (matt, robert, greg, martin, joseph)
   - Tuesday - [pairing](https://www.agileventures.org/events/human-connection-regular-pairing-sessions-4590050f-e2c6-47bc-83f0-1ead0bd3d88d) 18:30 UTC (matt + ?)
   - Wednesday - [pairing](https://www.agileventures.org/events/human-connection-regular-pairing-sessions) 10:30 UTC (matt + ?)
   - Thursday - Developers Strategy meeting 10:00 UTC (Dennis, Wolfgang, Greg, Lala, Matt, Sam)
