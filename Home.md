@@ -4,7 +4,7 @@ Pros/Cons Multiple Repos vs Monorepo
 
 Meeting Date/Time Overview
 --------------------------
-* [Meeting Overview](Meeting-Overview)
+* [Meeting Timings Overview](Meeting-Timings-Overview)
 
 Open App Ecosystem
 -------------------
