@@ -33,6 +33,7 @@ Sprint Kickoff
 * [2nd April 2019](2019-04-02-Sprint-Kickoff)
 * [19th March 2019](2019-03-19-Sprint-Kickoff)
 * [5th February 2019](2019-02-05-Sprint-Kickoff)
+* [16th April 2019 Inanna](https://github.com/Human-Connection/Human-Connection/wiki/2019-04-16-Sprint-Kickoff---Inanna)
 
 Sprint Review
 --------------------
