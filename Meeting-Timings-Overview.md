@@ -18,3 +18,6 @@ Some events occur weekly and others biweekly - in the list below we include exam
   - Thursday - [pairing](https://www.agileventures.org/events/human-connection-pairing-session-0cde3ba3-a03d-4416-b9e2-6b21298b460c) 15:15 - 16:15 UTC
   - Thursday - [pairing](https://www.agileventures.org/events/human-connection-pairing-session-099538d6-4513-4a94-a3ff-be954eb628f3) 16:45 - 17:45 UTC
   - Friday - [pairing](https://www.agileventures.org/events/human-connection-friday-style-pairing-session) 10:45 - 11:45 UTC
+
+
+There is also a 15-30 minute daily scrum held every weekday in discord at 9:45am UTC
