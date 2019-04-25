@@ -38,7 +38,7 @@ Ulf
 
 Joseph
 ------
-* looking forward 
+* looking forward to hackathon
 
 
 Robert
