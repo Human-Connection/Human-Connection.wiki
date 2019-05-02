@@ -96,7 +96,8 @@ Ulf: there are some specifications to follow if so
 
 
 ====================================================
-Action Item
------------
+
+Action Items
+------------
 * (all) reach out to non-googlers about joining hangouts
 * (???) get Dom access to the board
