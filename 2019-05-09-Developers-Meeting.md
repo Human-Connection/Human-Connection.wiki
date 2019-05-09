@@ -12,7 +12,7 @@ block
 
 plan
 - looking for new things to do (and working on docs)
-- use lintfix
+- use lintfix (sam recommends adding lintfix to the package.json)
 
 Sam
 ---
