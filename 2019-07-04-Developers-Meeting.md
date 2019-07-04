@@ -24,7 +24,7 @@ Human Connection Developer's Community Meeting
 * pair lots with Wolle, and hopefully others
 
 ### blockers
-not really
+* not really
 
 ## Alex
 * a lot has happened since last hangout
