@@ -1,7 +1,7 @@
 Human Connection Developer's Community Meeting
 =======================
 ## Wolle
-### Hashtags!!!
+* ### Hashtags!!!
 * pairing sessions yesterday(bring user mutation under control, hashtags), discussions(hashtags) with @roschaefer
 * how to manage click on link to search for Hashtags
 * reviewed meticulously user mutation `PR` by Robert and approved
