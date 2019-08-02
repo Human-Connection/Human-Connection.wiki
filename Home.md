@@ -14,6 +14,7 @@ Open App Ecosystem
 
 Developers Community Meeting Notes
 ----------------------------------
+* [2nd August 2019](2019-08-02-Developers-Meeting)
 * [4th July 2019](2019-07-04-Developers-Meeting)
 * [27th June 2019](2019-06-27-Developers-Meeting)
 * [20th June 2019](2019-06-20-Developers-Meeting)
