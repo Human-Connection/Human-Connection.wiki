@@ -1,12 +1,11 @@
-Security issue
+## Security issue
 
 @roschaefer currently giving very liberal access to collaborators on GitHub
-- giving access to change encrypted variables
-- DOCTL_ACCESS_TOKEN for example is sensitive
-- set up meeting after meeting
+*  giving access to change encrypted variables
+*  set up meeting after meeting
 
 
-Vue vs React
+## Vue vs React
     • @alina-beck talked last week and decided to use Vue
     • does it change things that we know that it is maintained by one person Ethan Yue
     • @roschaefer, he is the only fulltime, financed by the community, not Facebook
@@ -20,23 +19,20 @@ Vue vs React
     • @roschaefer best improvements are graphql, neo4j, styleguide, but neo4j has had difficulties implementing, styleguide difficult to maintain
     • 
 
-
-
-Mapbox Token
+## Mapbox Token
     • @martinhc what to do about it? Data privacy officer(Niki) has flagged it… we are currently sending user data to mapbox
     • @roschaefer we can implement it to use a proxy at the moment, @Greg implmented it, but we don’t know the motives for using mapbox
     • @martinhc will get in contact with Mapbox to see about contracts
     • https://www.programmableweb.com/api/openstreetmap
     • https://leafletjs.com
 
-Browser support
+## Browser support
     • @alina-beck need to do manual testing, make list of what is not working
     • @martinhc will get the help of the community
 
-Feedback from users
-    • user 1-to-1 interactions (list of contact details, you decide who can see- everyone, friends, on request)
+## Feedback from users
+     • user 1-to-1 interactions (list of contact details, you decide who can see- everyone, friends, on request)
     • browser compatibility
     • language filter(country?)
     • forgot password is broken because of email casing(bug)
-    • 
-
+ 
