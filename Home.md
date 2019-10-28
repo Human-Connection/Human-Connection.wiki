@@ -1,3 +1,6 @@
+Developer's Meeting
+* [28 October](2019-10-28-Developers-meeting)
+
 Pros/Cons Multiple Repos vs Monorepo
 ------------------------------------
 * [Multiple repos vs Monorepo](Multiple-Repos-vs-Monorepo)
