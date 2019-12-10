@@ -1,3 +1,7 @@
+Manual Testing Scripts
+------------------------------------
+* [Manual Testing Scripts](Manual-Testing-Scripts)
+
 Developer's Meeting
 * [28 October 2019](2019-10-28-Developers-meeting)
 
