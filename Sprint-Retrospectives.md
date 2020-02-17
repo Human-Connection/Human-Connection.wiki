@@ -1,5 +1,3 @@
-# Sprint Retrospectives
-
 ## 17.02.2020, 13:30
 ### What went well?
 - Alina: people on the team have started to take responsibility to make meetings more efficient by keeping themselves short and asking other people to stay on topic
